@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shwebean</title>
+
+    <link rel="stylesheet" href="./lib/css/reset.css">
+    <link rel="stylesheet" href="./lib/css/cummon.css">
+    <link rel="stylesheet" href="./lib/css/fonts.css">
+
+    <link rel="stylesheet" href="./lib/css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./lib/css/hamburgers.css">
+    <link rel="stylesheet" href="./lib/css/jquery.mb.YTPlayer.min.css">
+    <link rel="stylesheet" href="./lib/css/jquery.fullpage.css">
+
+    <link rel="stylesheet" href="./css/layout.css">
+    <link rel="stylesheet" href="./css/style.css">
+
+    <script src="./lib/js/jquery-1.12.4.min.js"></script>
+
+    <script src="./lib/js/swiper-bundle.min.js"></script>
+    <script src="./lib/js/jquery.mb.YTPlayer.min.js"></script>
+    <script src="./lib/js/jquery.fullpage.js"></script>
+    <script src="./lib/js/gsap.min.js"></script>
+
+    <script src="./js/custom.js"></script>
+
+    <!-- <div class="mobile-inner">
+        <div class="boundary-1440 flex">
+            <div class="right">
+                <div class="m-menu">
+                    <ul class="m-nav flex space-between">
+                        <li><span class="m-main rufina-bold">Company</span>
+                            <ul class="m-submenu">
+                                <li><a class="" href="">About Yeon</a></li>
+                                <li><a class="" href="">History</a></li>
+                                <li><a class="" href="">Vision</a></li>
+                            </ul>
+                        </li>
+                        <li><span class="m-main rufina-bold">Technology</span>
+                            <ul class="m-submenu">
+                                <li><a class="" href="">R&amp;D</a></li>
+                                <li><a class="" href="">Smart
+                                        Factory</a></li>
+                                <li><a class="" href="">IP</a></li>
+                                <li><a class="" href="">Certification</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li><span class="">Brand</span>
+                            <ul class="m-submenu">
+                                <li><a class="" href="">Shwebean</a></li>
+                            </ul>
+                        </li>
+                        <li><span class="m-main rufina-bold">Collections</span>
+                            <ul class="m-submenu">
+                                <li><a class="" href="">Rings</a>
+                                </li>
+                                <li><a class="" href="">Earrings</a></li>
+                                <li><a class="" href="">Necklaces</a>
+                                </li>
+                                <li><a class="" href="">Bracelets/Anklets</a>
+                                </li>
+                                <li><a class="" href="">Pendants</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li><span class="m-main rufina-bold">Media</span>
+                            <ul class="m-submenu">
+                                <li><a class="" href="">Catalog</a></li>
+                                <li><a class="" href="">Video</a></li>
+                                <li><a class="" href="">Exhibition</a></li>
+                            </ul>
+                        </li>
+                        <li><span class="m-main rufina-bold">Contact Us</span>
+                            <ul class="m-submenu">
+                                <li><a class="" href="">Inquire</a></li>
+                                <li><a class="" href="">Directions</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="copyright"> Copyright(c)2025 by YEON CO., LTD. All pictures cannot be copied without permission.
+        </div>
+    </div> -->
+
+</head>
+
+<body>
+    <div id="full_wrap">
+        <header id="header">
+            <div class="inner">
+                <h1>
+                    <a href="/">
+                        <img src="./images/logo.svg" alt="">
+                    </a>
+                </h1>
+
+                <nav class="gnb">
+                    <ul>
+                        <li><a href="">Company</a>
+                            <ul>
+                                <li><a href="">About Yeon</a></li>
+                                <li><a href="">History</a></li>
+                                <li><a href="">Vision</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="">Technology</a>
+                            <ul>
+                                <li><a href="">R&amp;D</a></li>
+                                <li><a href="">Smart Factory</a></li>
+                                <li><a href="">IP</a></li>
+                                <li><a href="">Certification</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="">Brand</a>
+                            <ul>
+                                <li><a href="">Shwebean</a></li>
+                                <li><a href="">Vision</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="">Collections</a>
+                            <ul>
+                                <li><a href="">Rings</a></li>
+                                <li><a href="">Earrings</a></li>
+                                <li><a href="">Necklaces</a></li>
+                                <li><a href="">Bracelets/Anklets</a></li>
+                                <li><a href="">Pendant</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="">Media</a>
+                            <ul>
+                                <li><a href="">Catalog</a></li>
+                                <li><a href="">Video</a></li>
+                                <li><a href="">Exhibition</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+
+                <nav class="gnb">
+                    <div class="utils">
+                        <a href="">Sign In</a>
+                        <a href="">Contact Us</a>
+                        <a href="">Inquire</a>
+                    </div>
+                </nav>
+
+                <button class="hamburger hamburger--spring mbtn" type="button">
+                    <span class="hamburger-box">
+                        <span class="hamburger-inner"></span>
+                    </span>
+                </button>
+
+            </div>
+        </header>
+
+        <section id="main_intro" class="section default">
+            <div class="wrap">
+                <div class="swiper main_intro_slide">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide slide-bg01 itm">
+                            <div class="bg"></div>
+                            <div class="inner">
+                                <div class="left">
+                                    <div class="title">
+                                        <h2 class="Rufina,serif;">Elevating Design,<br> Empowering Innovation</h2>
+                                        <p>
+                                            세련된 디자인과 획기적인 혁신으로 미래를<br> 만들어갑니다.
+                                        </p>
+                                        <a href="" class="default_btn lnk">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide slide-bg02 itm">
+                            <div class="bg"></div>
+                            <div class="inner">
+                                <div class="left">
+                                    <div class="title">
+                                        <h2 class="Rufina,serif;">Where Innovation<br>Meets Elegance</h2>
+                                        <p>
+                                            최첨단 아이디어와 시대를 초월한 세련미의 조화,<br>스타일과 혁신으로 미래를 만들어갑니다..
+                                        </p>
+                                        <a href="" class="default_btn lnk">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide slide-bg03 itm">
+                            <div class="bg"></div>
+                            <div class="inner">
+                                <div class="left">
+                                    <div class="title">
+                                        <h2 class="Rufina,serif;">Crafting Tomorrow’s<br>Elegance, Today</h2>
+                                        <p>
+                                            혁신과 우아함의 조화로 현대적인 우아함의<br>기준을 새롭게 정의합니다..
+                                        </p>
+                                        <a href="" class="default_btn lnk">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide slide-bg04 itm">
+                            <div class="bg"></div>
+                            <div class="inner">
+                                <div class="left">
+                                    <div class="title">
+                                        <h2 class="Rufina,serif;">Crafting Tomorrow’s<br>Elegance, Today</h2>
+                                        <p>
+                                            혁신과 우아함의 조화로 현대적인 우아함의<br>기준을 새롭게 정의합니다..
+                                        </p>
+                                        <a href="" class="default_btn lnk">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide slide-bg05 itm">
+                            <div class="bg"></div>
+                            <div class="inner">
+                                <div class="left">
+                                    <div class="title">
+                                        <h2 class="Rufina,serif;">Crafting Tomorrow’s<br>Elegance, Today</h2>
+                                        <p>
+                                            혁신과 우아함의 조화로 현대적인 우아함의<br>기준을 새롭게 정의합니다..
+                                        </p>
+                                        <a href="" class="default_btn lnk">바로가기</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="page"></div>
+        </section>
+
+        <section id="main_banner" class="section default">
+            <div class="inner">
+                <div class="main_banner">
+                    <div class="title">
+                        <h2>Today<br>
+                            with Style</h2>
+                        <a href="" class="default_btn lnk">자세히보기</a>
+                    </div>
+                </div>
+        </section>
+
+        <section id="new_product" class="section default">
+            <div class="inner">
+                <div class="main_banner">
+                    <div class="title">
+                        <h2>Crafting Today’s<br>Elegance</h2>
+                        <a href="" class="default_btn lnk">자세히보기</a>
+                    </div>
+                </div>
+        </section>
+
+
+
+        <section id="main_product" class="section default">
+            <div class="title">
+                <h2>New Product</h2>
+                <p>
+                    혁신과 우아함의 조화로 현대적인 우아함의<br>기준을 새롭게 정의합니다.
+                </p>
+            </div>
+
+            <div class="inner rflx">
+                <a href="" class="itm">
+                    <figure>
+                        <img src="./images/main_pruduct01.jpg" alt="">
+                    </figure>
+                    <div class="colorchips">
+                        <span style="background: #EEC6A7;"></span>
+                        <span style="background: #EFDDA1;"></span>
+                        <span style="background: #D6D6D6;"></span>
+                    </div>
+                    <strong>Rings_SET01R_18K Gold, 14K Gold</strong>
+                </a>
+
+                <a href="" class="itm">
+                    <figure>
+                        <img src="./images/main_pruduct03.jpg" alt="">
+                    </figure>
+                    <div class="colorchips">
+                        <span style="background: #EEC6A7;"></span>
+                        <span style="background: #EFDDA1;"></span>
+                        <span style="background: #D6D6D6;"></span>
+                    </div>
+                    <strong>Rings_SET01R_18K Gold, 14K Gold</strong>
+                </a>
+
+                <a href="" class="itm">
+                    <figure>
+                        <img src="./images/main_pruduct02.jpg" alt="">
+                    </figure>
+                    <div class="colorchips">
+                        <span style="background: #EEC6A7;"></span>
+                        <span style="background: #EFDDA1;"></span>
+                        <span style="background: #D6D6D6;"></span>
+                    </div>
+                    <strong>Rings_SET01R_18K Gold, 14K Gold</strong>
+                </a>
+
+                <a href="" class="itm">
+                    <figure>
+                        <img src="./images/main_pruduct03.jpg" alt="">
+                    </figure>
+                    <div class="colorchips">
+                        <span style="background: #EEC6A7;"></span>
+                        <span style="background: #EFDDA1;"></span>
+                        <span style="background: #D6D6D6;"></span>
+                    </div>
+                    <strong>Rings_SET01R_18K Gold, 14K Gold</strong>
+                </a>
+            </div>
+        </section>
+
+        <footer id="footer" class="section">
+            <div class="footer_wrap">
+                <div class="footer_top">
+                    <div class="left">
+                        <div class="lt">
+                            <strong>Shwebean Company</strong>
+                            <p>혁신과 우아함의 조화로 현대적인 우아함의<br>기준을 새롭게 정의합니다.</p>
+                            <div class="fb">
+                                <div class="footer_left_btn">
+                                    <a href="">문의하기</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="right">
+                        <nav>
+                            <h2>Company</h2>
+                            <ul>
+                                <li><a href="">About Yeon</a></li>
+                                <li><a href="">History</a></li>
+                                <li><a href="">Vision</a></li>
+                            </ul>
+                        </nav>
+                        <nav>
+                            <h2>Technolog</h2>
+                            <ul>
+                                <li><a href="">R&D</a></li>
+                                <li><a href="">Smart Factory</a></li>
+                                <li><a href="">IP</a></li>
+                                <li><a href="">Certification</a></li>
+                            </ul>
+                        </nav>
+                        <nav>
+                            <h2>Collections</h2>
+                            <ul>
+                                <li><a href="">Rings</a></li>
+                                <li><a href="">Earrings</a></li>
+                                <li><a href="">Necklaces</a></li>
+                                <li><a href="">Bracelets/Anklets</a></li>
+                                <li><a href="">Pendants</a></li>
+                            </ul>
+                        </nav>
+                        <nav>
+                            <h2>Brand</h2>
+                            <ul>
+                                <li><a href="">Shwebean</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+                <div class="footer_bottom">
+                    <div class="bottom_ir">
+                        <address>
+                            &copy;Copyright(c),LTD.All picturescannot becopied without
+                            permission.
+                        </address>
+                        <ul>
+                            <li class="pv"><a href="">개인정보처리방침</a> </li>
+                            <li><a href="">이용약관</a> </li>
+                            <li><a href="">개인정보방침</a> </li>
+                            <li><a href="">Responsible</a> </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer_b">
+                    <p>
+                        <span>Shwebean Company</span>
+                        <span>Address: 3rd Floor, 65-1, Dongseong-ro, Jung-gu, Daegu, Republic of Korea</span>
+                        <span>Mail: shwebean@naver.com</span>
+                        <span>Fax: +82-70-7844-1328</span>
+                        <span>Tel: +82-70-7844-1327</span>
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <aside class="side_lnk">
+        <ul>
+            <li><a href="#intro--" aria-label="Intro"></a></li>
+            <li><a href="#main_banner--" aria-label="Banner"></a></li>
+            <li><a href="#new_product--" aria-label="New"></a></li>
+            <li><a href="#main_product--" aria-label="Product"></a></li>
+            <li><a href="#footer--" aria-label="Footer"></a></li>
+        </ul>
+    </aside>
+
+
+
+</body>
+
+</html>
